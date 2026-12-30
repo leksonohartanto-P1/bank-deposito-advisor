@@ -1,0 +1,20 @@
+# Dependensi khusus Streamlit Community Cloud (lebih ringan dari
+# requirements.txt utama yang dipakai Docker). Versi dikunci supaya
+# model champion.joblib dibaca dengan versi scikit-learn yang sama.
+streamlit==1.69.0
+altair==6.4.0
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.9.1
+joblib==1.6.0
+pydantic==2.14.4
+httpx==0.28.1
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+langchain-openai==1.1.6
+langchain-anthropic==1.3.0
+langchain-text-splitters==1.2.0
+langgraph==1.3.3
+beautifulsoup4==4.15.0
+pypdf==7.4.0
+fastembed==0.10.0
