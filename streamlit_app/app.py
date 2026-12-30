@@ -329,7 +329,7 @@ def page_single() -> None:
             format_func=lambda key: VALUE_LABELS[name].get(key, key),
         )
 
-    with st.form("single"):
+    with st.form("form_single"):
         payload: dict[str, Any] = {}
         a, b, c = st.columns(3)
         payload["customer_id"] = a.text_input("Kode nasabah (bebas)", "contoh-001", max_chars=128)
